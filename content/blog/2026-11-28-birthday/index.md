@@ -1,5 +1,5 @@
 +++
-title = "Another Year, Another Birthday"
+title = "Birthday Chronicles, Part 1"
 description = "wait, its been a year ALREADY?"
 author = ["RetroBloxxer"]
 draft = true
