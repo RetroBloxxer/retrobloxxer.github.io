@@ -174,4 +174,4 @@ once recess came i apologized to the teacher and i told her that i was mad at so
 
 i went down to the locker area and a few girls came up to me asking me if i was doing good, i apologized to them and it was all good afterwards.
 2 days later, the other boys in my class raided another class due to them having a map of a girl in our class.
-after they took the map, the girls from the other class came and tried to steal the map and got an eraser of ours and i also cant stand not including fluxy bc he tried to steal another eraser we have (which was in a budget cut) and i did my best to protect that eraser (FUCK YEAH)
+after they took the map, the girls from the other class came and tried to steal the map and got an eraser of ours and i also cant stand not including fluxy bc he tried to steal another eraser we have (which was in a budget cut) and i did my best to protect that eraser (FUCK YEA)
