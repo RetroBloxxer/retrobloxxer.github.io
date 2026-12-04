@@ -41,7 +41,7 @@ MAN what am i doing 😭
 {% </alert> %}
 
 ## the party
-it went really nice, no losing my mind and no fluxy (yeah no his case cant be told)
+it went really nice, no losing my mind and no fluxy
 
 i invited a bunch of my friends INCLUDING... should i even tell this? whatever, continue
 
@@ -163,3 +163,15 @@ we also had family trips, which was nice at first but we had to stay like 8 WHOL
 my grandma was also used as a butler in some way
 
 and GUESS WHAT? BECAUSE OF MY DAD'S AUNT (basically the person who made my dad sandpaper and me study + the trips) I COULDNT MEET FLUXY (while we were still friends) UNTIL ONE DAY BEFORE WE LEFT THE PLACE
+
+## Losing my Mind & The Raid
+in the first week of school, some friends (including fluxy) called me a femboy and i was like "yeah yeah im a femboy" (<mark>THIS IS MEANT TO REFLECT SARCASM, IM NOT A FEMBOY AND ILL NEVER BE ONE</mark>) and then what happened?
+they were like WHAAAAAAAAAAAAAAA and i hurt myself bc i lost my mind.
+
+after a few lessons i was ragebaited again and hurt myself IN FRONT OF THE FUCKING TEACHER (and i was almost about to cry).
+once recess came i apologized to the teacher and i told her that i was mad at something, she was like "tell us if someone ragebaits you"
+(btw fluxy saw me and then decided to do the homer simpson bush tactic and disappeared)
+
+i went down to the locker area and a few girls came up to me asking me if i was doing good, i apologized to them and it was all good afterwards.
+2 days later, the other boys in my class raided another class due to them having a map of a girl in our class.
+after they took the map, the girls from the other class came and tried to steal the map and got an eraser of ours and i also cant stand not including fluxy bc he tried to steal another eraser we have (which was in a budget cut) and i did my best to protect that eraser (FUCK YEAH)
