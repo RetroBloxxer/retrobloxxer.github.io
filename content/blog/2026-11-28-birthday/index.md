@@ -175,3 +175,36 @@ once recess came i apologized to the teacher and i told her that i was mad at so
 i went down to the locker area and a few girls came up to me asking me if i was doing good, i apologized to them and it was all good afterwards.
 2 days later, the other boys in my class raided another class due to them having a map of a girl in our class.
 after they took the map, the girls from the other class came and tried to steal the map and got an eraser of ours and i also cant stand not including fluxy bc he tried to steal another eraser we have (which was in a budget cut) and i did my best to protect that eraser (FUCK YEA)
+
+## Cutting Ties with Fluxy
+> [!IMPORTANT]
+> please do not harrass or make hate speech, allegations or anything else about fluxy or our situation. this is NOT meant to be taken as a scandal and is just something that happened and it should NOT cause public outrage.
+
+this is another big BIG one in the collection, so get ready
+
+yk Fluxy or FrutigerAeroEnthusiast, right? the guy i traded my S4 mini with and did lots of other stuff? its about him.
+
+we had to cut our paths.
+he was my <abbr title="former best friend">FBF</abbr> before we cut our ties but now we are passed on to our own ways.
+heres why:
+
+first; around a few months ago, i gave my S4 mini to Fluxy and he gave me his S4 and i was VERY and i mean VERY excited to try that thing out!
+and it was very amazing UNTIL the start of 8th grade when he started calling me "scammer" and wanting his phone back. why? BC THE S4 MINI I GAVE HAD SOME SMALL ASS DEFECTS THAT HE REPAIRED. you see how IDIOTIC he is? anyway, i gave in and gave his S4 back and he gave me his J7 prime
+
+next, we were playing in the playground and there was this circle we call "spinner" bc it literally spins, THERES NO PROTECTION AND IF U FLY U FLY. he was gonna get on that spinner so me and one of my friends started spinning; one span the thing at MACH 3 SPEED and i just helped make it faster a little bit (the friend told me to stop and i did). next thing we see, he FLIES and hes like "OWW OWOWOWOWOW" and he starts saying fuck you to me, CONVINCED THAT I MADE HIM FALL. i lost my mind and he GIGGLED a little bit. see what i said? HE GIGGLED. then he went home. the 2 weeks in school were hell, he is acting like a homeless person (hand sign) and he is STILL convinced i did that to him
+
+after the 2 weeks, he apologized and i accepted his apology NOT KNOWING HE WOULD START CALLING ME <mark>MS.</mark> JUST TO GET MY ATTENTION
+
+and then i slowly started going away from him and then i told him the truth.
+hes still tryna use the peacemaker but IM NOT GIVING IN BC HE DOESNT UNDERSTAND. HE NEVER WILL UNDERSTAND. I TOLD HIS MOTHER THAT HE TOLD ME A BOY LIKED ME WHEN THE BOY HE WAS TALKING ABOUT IS LITERALLY STRAIGHT AND HE STILL CAME TO ME LIKE "so rude" LIKE DAWG AM I GAY? AM I FUCKING GAY? AM I TRANS? AM I BISEXUAL? LIKE WHAT THE FUCK R U ON?!
+
+he is SUCH an idiot that one of his friends (also mine) LITERALLY DID THE SAME THING I DID.
+
+btw even tho i stated it; please do not harrass or make hate speech, allegations or anything else about fluxy or our situation. this is NOT meant to be taken as a scandal and is just something that happened and it should NOT cause public outrage.
+
+# conclusion
+just a notice, i didnt even need to state this year's bday party bc i literally told it at the top
+
+anyway, this is kind of the end of the GOLIATH sized blog post (i think) and i hope i see you in the next one
+
+see ya
