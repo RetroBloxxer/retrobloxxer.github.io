@@ -6,10 +6,12 @@ updated = 2026-12-06
 
 [taxonomies]
 tags = ["misc"]
+category = ["fire"]
 
 [extra]
 banner = "bday_banner.png"
 accent_color = "hsl(277, 100%, 47%)"
+trigger = "headers [The Daballer Scandal](https://retrobloxxer.github.io/blog/birthday/#the-daballer-scandal) and [pStar!](https://retrobloxxer.github.io/blog/birthday/#pstar-make-18-videos-with-a-single-click) contain inappropiate content. viewer disrection is advised and please skip to the next header if you aren't comfortable with these types of content."
 +++
 
 # first of all
@@ -30,15 +32,12 @@ now, what if i said i was 12 back then? or 11? OR 10?! i would've been banned an
 so, i HAD to lie and make myself 13 so i could fit in ESPECIALLY when im in like a huge amount of servers
 
 i deeply apologize for lying to you all and decieving you for about 2 years (or one year) (since my discord account's creation) and i really wont do something like this again.
-the only thing is: i like being in discord <small>and yes, im careful when it comes to predators. i have gotten experience bc of [HIS](https://retrobloxxer.github.io/daballer) situation)
-i can meet people the same brain wiring as myself and a lot more
-i met anins1der (really great guy) and a lot more
+the only thing is: i like being in discord <small>and yes, im careful when it comes to predators. i have gotten experience bc of [HIS](https://retrobloxxer.github.io/daballer) situation).</small>
+i met anins1der (really great guy) and a lot more ppl that i hope dont leave.
 
 anyway, back to the main topic
 
-{% <alert icon="user" title="writer's note" color="yellow"> %}
-MAN what am i doing 😭
-{% </alert> %}
+<small>MAN what am i doing :sob:</small>
 
 ## the party
 it went really nice, no losing my mind and no fluxy
@@ -55,9 +54,7 @@ one glows and is the galaxy (literally) and the other one is a 3D printed octopu
 
 a certain friend made a matte knife (basically a weapon out of wood i think) and he gave to me
 
-{% <alert icon="user" title="writer's note" color="yellow"> %}
-btw i thought the tip wasnt sharp, it was VERY sharp and my mom confiscated it
-{% </alert> %}
+(btw i thought the tip of that thing wasnt sharp. it was and my mom confiscated it)
 
 # the timeline | 15/11/2025 - 28/11/2026
 oh yeah i forgot
