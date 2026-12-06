@@ -6,7 +6,7 @@ updated = 2026-12-06
 
 [taxonomies]
 tags = ["misc"]
-category = ["fire"]
+categories = ["fire"]
 
 [extra]
 banner = "bday_banner.png"
