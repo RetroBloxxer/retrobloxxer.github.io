@@ -2,13 +2,13 @@
 title = "Birthday Chronicles, Part 1"
 description = "wait, its been a year ALREADY?"
 author = ["RetroBloxxer"]
-draft = true
+updated = 2026-12-06
 
 [taxonomies]
 tags = ["misc"]
 
 [extra]
-# banner = "bday_banner.webp"
+banner = "bday_banner.png"
 accent_color = "hsl(277, 100%, 47%)"
 +++
 
@@ -68,7 +68,7 @@ its time to summarize the timeline between last year and this year in chronologi
 so
 where do i start
 
-## the daballer scandal
+## The Daballer Scandal
 i think it happend in like this year or the year before but i dont even know yet, just wanted to tell bc it IS that big
 
 (btw the "we" is used for the friend group including Tuxedoesi [Cashier_GASA4], Fisher [daballer's brother] and more)
@@ -108,7 +108,7 @@ he was later executed and there are actually 2 explanations of this (witness exp
 even though the witness cases diffrentiate from eachother, it is still obvious that daballer had died.
 may you rest in hell. you are a menace to every mankind that has ever existed
 
-## last year's birthday (28/11/2025)
+## Last Year's Birthday (28/11/2025)
 yk we always celebrate our birthdays!!!!!
 
 jokes aside, i turned 12 that year and the party was... HELL.
