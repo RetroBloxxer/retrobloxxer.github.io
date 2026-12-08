@@ -202,6 +202,14 @@ btw even tho i stated it; please do not harrass or make hate speech, allegations
 # conclusion
 just a notice, i didnt even need to state this year's bday party bc i literally told it at the top
 
-anyway, this is kind of the end of the GOLIATH sized blog post (i think) and i hope i see you in the next one
+anyway, this is kind of the end of the GOLIATH sized blog post i wrote.
+im really happy to actually see my bday go peacefully and explain the BIG and i mean BIG stuff that happened
 
-see ya
+thank you all for supporting me on my 13th bday and i hope you forgive for what i did (age)
+
+anyway, see ya
+
+# for reference
+- [Monthly Recap 1 (first week header)](https://retrobloxxer.github.io/blog/recap/#first-week)
+- [1 Month of Vacation, 1 Month of Slavery and Hell](https://retrobloxxer.github.io/blog/vacation-again/)
+- [Daballer..](https://retrobloxxer.github.io/daballer/)
