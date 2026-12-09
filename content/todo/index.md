@@ -40,5 +40,5 @@ thingamasillys, sidequests, stuff and everything that i need to do
       - [ ] get touchpad drivers for toshsucker
   - [ ] add splash screen to website
   - [X] make new banner
-  - [ ] celebrate my birthday PEACEFULLY
+  - [X] celebrate my birthday PEACEFULLY
   - [X] diet coke
